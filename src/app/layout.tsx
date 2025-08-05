@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Header from "./components/ui/Header";
+import ContactCard from "./components/ContactCard";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,8 +26,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
+      <body className={`bg-gray-100 ${geistSans.variable} ${geistMono.variable} min-h-screen flex flex-col justify-betwee`}>
+        <Header/>
+          <div className="flex-grow">{children}</div>
+          <section id="contact">
+            <ContactCard/>
+          </section>
       </body>
     </html>
   );
