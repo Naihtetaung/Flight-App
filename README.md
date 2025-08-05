@@ -34,3 +34,8 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+I used this api to fetch data
+curl --request GET \
+	--url 'https://booking-com18.p.rapidapi.com/flights/auto-complete?query=New%20York' \
+	--header 'x-rapidapi-host: booking-com18.p.rapidapi.com' \
+	--header 'x-rapidapi-key: 820f46e9b2mshd4f5c45ca0c4989p19edc1jsna517c97909e2'
